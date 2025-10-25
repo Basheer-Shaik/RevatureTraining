@@ -1,0 +1,49 @@
+
+
+Features of Python:
+
+.OOPs
+	every variable is any object
+
+.In python , have (IMPLICIT REFERENCES) INFARANCE that can identify the data given
+.does python have CONSTENTS ? {NO}
+
+
+VARIABLES:
+
+	.HOW THE variables ARE STORED IN MEMORY ?
+	. float vs decimal
+	. type()
+	. In python, every data type is a CLASS
+	. None type in python; None value in python is EMPTY i.e we will get nothing
+
+
+OPERATORS:
+	
+	. ASSIGNMENT:
+	. ARTHIMETIC:
+	. COMPARISON/RELATIONAL:
+	. LOGICAL: {and or not}
+	. BITWISE: {& |  ^}
+	. SHIFT:	{ (<<)	left shift -> moving the no.of bits to left i.e bits on left will be skipped so that the right part zeros are added    ; 
+			   (>>)	right shift -> moving the no.of bits to right so that the left part zeros are added  }
+
+
+	. MEMBERSHIP (in , not in): to check where the element in a data structure or not
+
+	. IDENTITY (is , is not): to check where the element belongs to some category or not
+						-> num1=5	type(num1) is int	-True
+
+
+TYPE CASTING:
+
+	1.Implicit : compailer will convert 
+	2.Explicit :
+
+
+
+
+
+
+	
+	

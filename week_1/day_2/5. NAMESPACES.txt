@@ -1,0 +1,25 @@
+NAMESPACES:
+
+		A namespace is like a container (or a box) that holds names (identifiers) and their corresponding objects (values).
+
+		# Global namespace
+		x = 10  
+
+		def outer():
+   			 # Enclosing namespace
+   			 y = 20  
+    			def inner():
+        			# Local namespace
+        			z = 30
+        			print(x, y, z)
+    
+   			 inner()
+
+		outer()
+
+
+		.there are 4 types:
+			.build-in namespaces : print(), len()
+			.global       ''
+			.local         ''
+			.enclosing  ''

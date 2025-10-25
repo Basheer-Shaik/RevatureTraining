@@ -1,0 +1,65 @@
+DATA STRUCTURES:
+	
+	list[ ], tuple( ), set{ } , dict{ } 
+
+
+
+	id() --> is to know the id of the  specific strings/ data structure
+			.id is : id of instance of the object
+-----------------------------------------------------------------------------------------------------------------------------------------
+	list():
+
+		list1=list2.copy()  // here list1 and list2 are two different objects
+		list3=list2     // list3 is just the reference of the list2 so the both have the same id
+
+		list1.clear() -> clear all the elements in the list
+		del(list1) -> will completly delete the list from the memory
+		
+-------------------------------------------------------------------------------------------------------------------------------------------	
+
+	tuple() :
+
+		only 2 methods exists: count() and index()
+
+		del(tup) -> can be deleted 
+		
+		
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+	set{}:
+		
+		. in set; elements are not in order as you inserted
+		. not allowed duplicates
+		. not in any sorted order
+		. elements will arrange or rearrange by themselves
+		. set1.union(set2) --> returns a new set
+		. set1.insertion(set2) -->    ''
+		. set1.difference(set2) -->  ''
+		. 
+-----------------------------------------------------------------------------------------------------------------------------------------	
+
+		
+	dict{ }:
+
+		. (key, value) pairs
+		. mutable
+		. named index : that means through the 'key' ; its respective 'value' is accessed
+		. key and values can be in any type
+		. 
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+
+
+
+
+	

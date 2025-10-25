@@ -1,0 +1,155 @@
+STRING:
+
+>>> str="hello there"
+>>> str
+'hello there'
+>>> str[1]
+'e'
+>>> str[-1]
+'e'
+-------------------------------------------------------------------------------------------------------------------------
+	generally str[start:stop:step]:  	step is always increments ' + ' ; so to make it decrement since we are reducing the step we do '  -  '  ;
+
+>>> str[-1:3]
+''
+>>> str[-1:-3]
+''
+>>> str[1:3]
+'el'
+>>> str[-1:-3:-1]
+'er'
+>>> str[-1:3:-1]
+'ereht o'
+>>>
+
+----------------------------------------------------------------------------------------------------------------------------
+	STRING METHODS:
+		
+>>> str.capitalize()
+	'Hello there'
+>>> str.title()
+	'Hello There'
+>>> str.upper()
+	'HELLO THERE'
+>>> str.lower()
+	'hello there'
+
+...................................................................................
+>>> str.split()
+['hello', 'there']
+>>> str.split('e')
+['h', 'llo th', 'r', '']
+>>> str.split('-')
+['hello there']
+
+.................................................................................
+>>> str.join("12345")
+'1hello there2hello there3hello there4hello there5'
+>>>str.strip()
+		trims the all left and right spaces
+
+
+
+...................................................................................
+
+>>> str.count('e')
+3
+>>> len(str)
+11
+>>>str.replace("e","i")
+..................................................................................
+>>> str.startswith("hell")
+True
+>>> str.startswith("hekk")
+False
+>>> str.endswith("ere")
+True
+......................................................................................
+>>> str.find("t")
+6
+>>> str.find('e')
+1
+>>> str.find("llo th")
+2
+>>> str.find("badhu")
+-1
+.....................................................................................
+>>> str.index("e")
+1
+>>> str.index("ello t")
+1
+>>> str.index("ffg")
+Traceback (most recent call last):
+  File "<python-input-49>", line 1, in <module>
+    str.index("ffg")
+    ~~~~~~~~~^^^^^^^
+ValueError: substring not found
+>>>
+.......................................................................................
+
+
+
+
+
+
+
+
+
+
+----------------------------------------------------------------------------------------------------------------------------
+----------------------------------------------QUIZ QUESTION---------------------------------------------------------------
+🧠 Case 1: str[1:3]
+
+✅ Moves forward from index 1 to before index 3
+→ 'el'
+
+⚠️ Case 2: str[-1:-3]
+
+Now look carefully:
+
+start = -1 → last character 'e'
+
+stop = -3 → third-to-last character 'r'
+
+step = +1 (default, forward)
+
+But since start is after stop, and step is positive (→ forward),
+Python says: “No way to go from -1 to -3 in forward direction”
+➡️ So it returns empty string ''.
+
+⚠️ Case 3: str[-1:3]
+
+Same logic — start (-1, last char) is after stop (3),
+but you didn’t give a negative step,
+so Python won’t “reverse” automatically.
+➡️ Result: empty string again.
+
+✅ How to get the last 2 characters
+
+There are 3 good ways 👇
+
+Option 1 — Simplest:
+str[-2:]
+# 're'
+
+
+➡️ Start from 2nd last character to the end.
+
+Option 2 — Using step (reverse slice):
+str[-1:-3:-1]
+# 'er'
+
+
+➡️ Goes backward (because of -1 step).
+
+If you want it in correct order:
+
+str[-1:-3:-1][::-1]
+# 're'
+
+Option 3 — Using length:
+str[len(str)-2 : len(str)]
+# 're'
+
+--------------------------------------------------------------------------------------------------------------------------
+		

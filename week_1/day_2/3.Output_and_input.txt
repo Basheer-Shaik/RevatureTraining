@@ -1,0 +1,19 @@
+
+OUTPUT :
+
+	.print("something will be printed")
+	.print(5+'5') ---> TypeError
+	.print('5'+5) ---> TypeError
+	.print('5'+'5') --> 55 
+	.In print() : '   ,   '    is used to separate the values
+		print("sum : " , 5+10)    ---->   sum : 15
+
+
+INPUT:
+
+	input():
+
+		it returns 2 values :
+				1.status : {if data is given the status is TRUE ; if no data is given the status is FALSE}
+				2.data
+			

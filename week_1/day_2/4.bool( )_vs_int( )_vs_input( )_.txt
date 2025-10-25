@@ -1,0 +1,60 @@
+
+
+	bool() vs int() vs input():
+
+				if i give bool("5") bool taking it as string for everything under "" but when the int("5") it converts the direct int value why not the bool() value can't   ???
+
+							1️⃣ What input() returns
+
+input() always returns a string.
+
+x = input("num: ")  # even if you type 5
+print(type(x))      # <class 'str'>
+
+
+So after this line, x == "5" (a string).
+
+🧩 2️⃣ What int("5") does
+
+int() is designed to convert strings that represent numbers into integers.
+
+✅ It interprets the text "5" as the number 5.
+
+int("5")  →  5
+int("-99") → -99
+int("abc") → ❌ ValueError
+
+🧩 3️⃣ What bool("5") does
+
+bool() does not interpret the content of the string —
+it only checks whether the object is empty or not.
+
+✅ So:
+
+bool("5")    → True   (non-empty string)
+bool("")     → False  (empty string)
+
+
+It doesn’t care what’s inside the string — "0", "False", "5", "anything" — all are True, because they are non-empty strings.
+
+🧠 Why this design choice?
+
+Because:
+
+bool() works on any Python object, not just strings.
+
+It’s meant to tell you “is this object empty / zero / None?”, not to convert text into a boolean meaning.
+
+Example:
+
+bool([])   → False   # empty list
+bool([1])  → True    # non-empty list
+bool(0)    → False   # zero is False
+bool(5)    → True    # any nonzero number is True
+bool(None) → False
+
+
+So when you do bool("5"), it’s applying the same rule:
+
+A non-empty object → True
+An empty object → False
